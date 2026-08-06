@@ -19,8 +19,10 @@ setup(
         'pyrender',
         'python-fcl',
         'pyyaml',
+        'scipy',
         'scikit-image',
         'tabulate',
         'torch',
+        'trimesh',
     ],
 )

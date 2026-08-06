@@ -1,5 +1,19 @@
 # DexYCB Toolkit
 
+## AnyScaleGrasp handover export
+
+The `anyscalemain` branch adds a sequence-level producer for the DexYCB
+20210415 trajectory release. It emits at most one formatted grasp record per
+physical sequence and does not read RGB, depth, segmentation, or per-camera
+label files. See [docs/anyscalegrasp_export.md](docs/anyscalegrasp_export.md)
+for the pinned source/output contract, safety guards, and reproducible
+commands.
+
+This producer is tracked by
+[`DexGrasp-TH/AnyScaleGraspMain#34`](https://github.com/DexGrasp-TH/AnyScaleGraspMain/issues/34).
+
+---
+
 DexYCB Toolkit is a Python package that provides evaluation and visualization tools for the DexYCB dataset. The dataset and results were initially described in a CVPR 2021 paper:
 
 **DexYCB: A Benchmark for Capturing Hand Grasping of Objects**  
