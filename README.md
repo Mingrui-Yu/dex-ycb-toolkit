@@ -12,6 +12,20 @@ commands.
 This producer is tracked by
 [`DexGrasp-TH/AnyScaleGraspMain#34`](https://github.com/DexGrasp-TH/AnyScaleGraspMain/issues/34).
 
+## AnyScaleGrasp lift-off/table-frame export
+
+The `anyscalemain` branch also provides a separate, versioned producer that
+detects the target object's first persistent lift from its posed-mesh support
+trajectory and rigidly expresses the complete object/MANO grasp in a
+right-handed table frame with `+z` upward and the calibrated tabletop at
+`z=0`. It preserves the Issue #34 official-keyframe/world-frame output and
+never overwrites it.
+
+See [docs/anyscalegrasp_liftoff_table.md](docs/anyscalegrasp_liftoff_table.md)
+for the coordinate and selection contracts, failure policy, audit/pilot modes,
+validation commands, and evidence layout. This producer is tracked by
+[`DexGrasp-TH/AnyScaleGraspMain#58`](https://github.com/DexGrasp-TH/AnyScaleGraspMain/issues/58).
+
 ---
 
 DexYCB Toolkit is a Python package that provides evaluation and visualization tools for the DexYCB dataset. The dataset and results were initially described in a CVPR 2021 paper:
